@@ -86,7 +86,7 @@
 6. `weekly-summary` — 달성/미달성 + 스트릭 포맷으로 개편
 7. 재가동: `season1-pause.md` 절차 (pg_cron 2개 재등록, `/인증` 커맨드 재등록) — 단 GitHub Actions sync·계정 함수는 제외
 8. bugs/open 001·002 → closed 이동
-9. 유닛 테스트 갱신 (`/unit-test` 통과 후 배포)
+9. 유닛 테스트 갱신 (`/test-edge-functions` 통과 후 배포)
 
 **검증 기준** (behavior 규칙): 배포 후 실제 `/인증` 제출 1건 → Sheets 행 추가 + follow-up 메시지 + 갤러리 반영 확인. 주간 정산은 수동 트리거 1회로 카드 수신 확인.
 
